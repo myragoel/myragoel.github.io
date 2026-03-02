@@ -134,6 +134,21 @@ h3 { font-size: 1.4rem; }
 .cat-art { color: var(--coral); }
 .cat-adventures { color: #E67E22; }
 
+.write-btn {
+  background: var(--coral) !important;
+  color: var(--white) !important;
+  border-radius: 20px !important;
+  padding: 0.3rem 1rem !important;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.write-btn:hover {
+  background: var(--teal) !important;
+  color: var(--white) !important;
+  transform: scale(1.05);
+}
+
 /* --- Main Content --- */
 .content {
   max-width: 900px;
