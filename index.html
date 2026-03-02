@@ -1,0 +1,25 @@
+---
+layout: default
+title: Home
+---
+<div class="hero">
+  <h1>Welcome to Myra's World!</h1>
+  <p>Stories, diary entries, art, and adventures — all by Myra.</p>
+</div>
+
+<div class="post-grid">
+  {% for post in site.posts %}
+  <div class="post-card">
+    <div class="post-card-body">
+      <div class="post-card-meta">
+        <time>{{ post.date | date: "%B %d, %Y" }}</time>
+        {% if post.category %}
+          <span class="category-badge {{ post.category }}">{{ post.category }}</span>
+        {% endif %}
+      </div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="post-card-excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
