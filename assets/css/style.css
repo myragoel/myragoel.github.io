@@ -1,0 +1,375 @@
+/* ============================================
+   Myra's World — Colorful Playful Theme
+   ============================================ */
+
+/* --- Reset & Base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --coral: #FF6B6B;
+  --teal: #4ECDC4;
+  --yellow: #FFE66D;
+  --lavender: #A78BFA;
+  --pink: #FF9FF3;
+  --bg: #FFF9F0;
+  --text: #2D3436;
+  --text-light: #636E72;
+  --white: #FFFFFF;
+  --shadow: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-hover: 0 8px 24px rgba(0,0,0,0.12);
+  --radius: 16px;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--teal);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--coral);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4 {
+  font-family: 'Bubblegum Sans', cursive;
+  color: var(--coral);
+  line-height: 1.3;
+}
+
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.4rem; }
+
+/* --- Header --- */
+.site-header {
+  background: var(--white);
+  border-bottom: 4px solid var(--yellow);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.site-title {
+  font-family: 'Bubblegum Sans', cursive;
+  font-size: 2rem;
+  color: var(--coral);
+  text-decoration: none;
+}
+
+.site-title:hover {
+  color: var(--teal);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 2px solid var(--teal);
+  border-radius: 8px;
+  font-size: 1.5rem;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+  color: var(--teal);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-links a:hover {
+  background: var(--yellow);
+  color: var(--text);
+}
+
+.cat-stories { color: var(--lavender); }
+.cat-diary { color: var(--teal); }
+.cat-art { color: var(--coral); }
+.cat-adventures { color: #E67E22; }
+
+/* --- Main Content --- */
+.content {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  flex: 1;
+  width: 100%;
+}
+
+/* --- Homepage --- */
+.hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: var(--text-light);
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* --- Post Cards --- */
+.post-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.post-card-body {
+  padding: 1.2rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-card-body h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.post-card-body h2 a {
+  color: var(--text);
+}
+
+.post-card-body h2 a:hover {
+  color: var(--coral);
+}
+
+.post-card-meta {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.post-card-excerpt {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+/* --- Category Badges --- */
+.category-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  color: var(--white);
+}
+
+.category-badge.stories { background: var(--lavender); }
+.category-badge.diary { background: var(--teal); }
+.category-badge.art { background: var(--coral); }
+.category-badge.adventures { background: var(--yellow); color: var(--text); }
+
+/* --- Individual Post --- */
+.post-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px dashed var(--yellow);
+}
+
+.post-header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.post-meta {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.post-content {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.post-content p {
+  margin-bottom: 1.2rem;
+}
+
+.post-content h2 {
+  margin: 2rem 0 1rem;
+}
+
+.post-content h3 {
+  margin: 1.5rem 0 0.8rem;
+}
+
+.post-content ul, .post-content ol {
+  margin: 1rem 0 1.2rem 1.5rem;
+}
+
+.post-content li {
+  margin-bottom: 0.4rem;
+}
+
+.post-content blockquote {
+  border-left: 4px solid var(--lavender);
+  padding: 0.8rem 1.2rem;
+  margin: 1.2rem 0;
+  background: rgba(167, 139, 250, 0.08);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-style: italic;
+}
+
+.post-content img {
+  display: block;
+  margin: 1.5rem auto;
+  box-shadow: var(--shadow);
+}
+
+.post-content code {
+  background: rgba(78, 205, 196, 0.15);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* --- Category Page --- */
+.category-header {
+  margin-bottom: 2rem;
+}
+
+.category-header h1 {
+  font-size: 2.2rem;
+}
+
+.category-header p {
+  color: var(--text-light);
+  font-size: 1.1rem;
+}
+
+/* --- About Page --- */
+.about-content {
+  font-size: 1.1rem;
+}
+
+.about-content h1 {
+  margin-bottom: 1rem;
+}
+
+/* --- Footer --- */
+.site-footer {
+  background: var(--white);
+  border-top: 4px solid var(--teal);
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  html {
+    font-size: 16px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .post-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 0.5rem;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+  }
+}
