@@ -1,0 +1,36 @@
+title: "Myra's World"
+description: "A colorful blog by Myra Goel — stories, diary, art, and adventures!"
+author: "Myra Goel"
+url: "" # Will be set to https://<username>.github.io when deployed
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+# Collections
+collections_dir: ""
+
+# Category settings
+category_dir: categories
+
+# Defaults - every post gets layout: post automatically
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - docs
+  - HOW-TO-POST.md
+  - README.md
