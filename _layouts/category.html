@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<div class="category-header">
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.description }}</p>
+</div>
+
+{% assign filtered_posts = site.posts | where: "category", page.category_filter %}
+
+{% if filtered_posts.size > 0 %}
+<div class="post-grid">
+  {% for post in filtered_posts %}
+  <div class="post-card">
+    <div class="post-card-body">
+      <div class="post-card-meta">
+        <time>{{ post.date | date: "%B %d, %Y" }}</time>
+        <span class="category-badge {{ post.category }}">{{ post.category }}</span>
+      </div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="post-card-excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<p>No posts in this category yet. Be the first to write one!</p>
+{% endif %}
