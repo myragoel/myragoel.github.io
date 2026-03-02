@@ -1,7 +1,7 @@
 title: "Myra's World"
 description: "A colorful blog by Myra Goel — stories, diary, art, and adventures!"
 author: "Myra Goel"
-url: "" # Will be set to https://<username>.github.io when deployed
+url: "https://myragoel.github.io"
 baseurl: ""
 
 # Build settings
