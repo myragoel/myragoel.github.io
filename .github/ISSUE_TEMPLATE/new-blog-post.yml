@@ -1,0 +1,41 @@
+name: "New Blog Post"
+description: "Write a new blog post! Fill in the form and click Submit."
+title: "[Blog] "
+labels: ["blog-post"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Write a New Blog Post!
+        Fill in the boxes below and click **Submit** at the bottom. Your post will appear on the blog in about 2 minutes!
+
+  - type: input
+    id: post-title
+    attributes:
+      label: "Post Title"
+      description: "What do you want to call your post?"
+      placeholder: "My Amazing Day"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category"
+      description: "What kind of post is this?"
+      options:
+        - diary
+        - stories
+        - art
+        - adventures
+    validations:
+      required: true
+
+  - type: textarea
+    id: content
+    attributes:
+      label: "Your Post"
+      description: "Write your post here! You can drag pictures into this box too!"
+      placeholder: "Start writing your post here..."
+    validations:
+      required: true
